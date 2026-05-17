@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ImpulseVault</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body class="popup-body">
+    <main class="popup-shell">
+      <header class="popup-header">
+        <div class="brand"><img src="./icons/icon48.png" alt=""> <span>ImpulseVault</span></div>
+        <button class="icon-button" id="settingsButton" title="Settings" aria-label="Settings">⚙</button>
+      </header>
+      <section class="popup-stats" aria-label="Vault summary">
+        <article class="popup-stat card"><span class="stat-icon">🔒</span><div><span class="stat-number" id="lockedCount">0</span><span class="muted">Locked</span></div></article>
+        <article class="popup-stat card"><span class="stat-icon purple">🔓</span><div><span class="stat-number" id="unlockedCount">0</span><span class="muted">Unlocked</span></div></article>
+        <article class="popup-stat card"><span class="stat-icon green">$</span><div><span class="stat-number" id="savingsTotal">$0</span><span class="muted">Estimated savings</span></div></article>
+      </section>
+      <section class="site-toggle card">
+        <div><strong>Enabled on this site</strong><br><span class="muted" id="currentDomain">Current tab</span></div>
+        <label class="switch"><input id="siteEnabled" type="checkbox" checked><span class="slider"></span></label>
+      </section>
+      <button class="button primary full" id="manualVaultButton">⊕ Add this page to Vault</button>
+      <section>
+        <div class="vault-toolbar"><h2>Recent vault items</h2><button class="button ghost" id="viewAllButton">View all</button></div>
+        <div class="recent-list" id="recentList"></div>
+      </section>
+      <nav class="popup-links" aria-label="Extension pages">
+        <button class="popup-link" id="dashboardButton">⌂ Open dashboard <span>›</span></button>
+        <button class="popup-link" id="settingsLinkButton">⚙ Settings <span>›</span></button>
+        <button class="popup-link" id="disableSiteButton">🛡 Disable on this site <span>›</span></button>
+      </nav>
+    </main>
+    <footer class="popup-footer"><span><span class="privacy-dot"></span> Stored locally. No account.</span><a href="https://tayor.github.io/ImpulseVault/privacy.html" target="_blank" rel="noreferrer">Learn more →</a></footer>
+    <script type="module" src="./popup.ts"></script>
+  </body>
+</html>

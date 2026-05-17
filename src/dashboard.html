@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ImpulseVault - Vault Dashboard</title><link rel="stylesheet" href="./styles.css"></head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand"><img src="./icons/icon128.png" alt=""><span>ImpulseVault</span></div>
+        <p class="tagline">Pause the purchase. Keep the choice.</p>
+        <nav class="nav" aria-label="Primary">
+          <a class="active" href="./dashboard.html">⌂ Vault</a>
+          <a href="./dashboard.html#savings">☑ Savings</a>
+          <a href="./settings.html">⚙ Settings</a>
+          <a href="./settings.html#privacy">🛡 Privacy</a>
+          <a href="./settings.html#sites">◎ Supported Sites</a>
+        </nav>
+        <section class="privacy-card card"><h3>Privacy by design</h3><p class="muted">Stored locally on this device.</p><p class="muted">No account. No telemetry.</p><a href="https://tayor.github.io/ImpulseVault/privacy.html" target="_blank" rel="noreferrer">Learn more →</a></section>
+      </aside>
+      <main class="main">
+        <header class="page-head">
+          <div><h1>Vault Dashboard</h1><p class="muted">Your paused purchases, on your terms.</p></div>
+          <select id="sortSelect" aria-label="Sort vault items"><option value="locked">Sort by: Locked (newest)</option><option value="unlock">Sort by: Unlock time</option><option value="price">Sort by: Price</option></select>
+        </header>
+        <section class="stats-grid" aria-label="Vault metrics">
+          <article class="metric green card"><span class="stat-icon green">$</span><div><span class="muted">Estimated savings</span><strong id="estimatedSavings">$0</strong><small class="muted" id="abandonedCount">From 0 abandoned items</small></div></article>
+          <article class="metric card"><span class="stat-icon">🔒</span><div><span class="muted">Pending locked value</span><strong id="pendingValue">$0</strong><small class="muted" id="lockedItems">Across 0 locked items</small></div></article>
+          <article class="metric card"><span class="stat-icon purple">🔓</span><div><span class="muted">Unlocked items</span><strong id="unlockedItems">0</strong><small class="muted">Ready for you</small></div></article>
+          <article class="metric orange card"><span class="stat-icon">Ⅱ</span><div><span class="muted">Purchases paused</span><strong id="pausedCount">0</strong><small class="muted">All time</small></div></article>
+        </section>
+        <section>
+          <div class="vault-toolbar"><div><h2>Your vaulted items</h2><p class="muted">Items are locked for a cooling-off period. You're in control.</p></div><button class="button" id="archiveButton">View archived</button></div>
+          <div class="filter-row" aria-label="Vault filters">
+            <label>Status <select id="statusFilter"><option value="active">Active</option><option value="locked">Locked</option><option value="unlocked">Unlocked</option><option value="abandoned">Abandoned</option><option value="continued">Continued</option><option value="purchased">Purchased</option><option value="all">All</option></select></label>
+            <label>Merchant <input id="merchantFilter" placeholder="Any merchant"></label>
+            <label>Min price <input id="minPriceFilter" inputmode="decimal" placeholder="$0"></label>
+            <label>Max price <input id="maxPriceFilter" inputmode="decimal" placeholder="No max"></label>
+          </div>
+          <div class="vault-grid" id="vaultGrid"></div>
+        </section>
+      </main>
+    </div>
+    <footer class="app-footer"><span><span class="privacy-dot"></span> Stored locally on this device.</span><span>Your data never leaves your browser. No account. No telemetry.</span></footer>
+    <script type="module" src="./dashboard.ts"></script>
+  </body>
+</html>

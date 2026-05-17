@@ -1,0 +1,35 @@
+{
+  "name": "impulsevault",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first Chrome extension that adds a cooling-off vault before online purchases.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "lint": "npm run typecheck",
+    "test": "vitest run",
+    "build": "node scripts/generate-assets.mjs && vite build && node scripts/copy-static.mjs && node scripts/capture-screenshots.mjs",
+    "package": "npm run build && node scripts/package-extension.mjs",
+    "verify:build": "node scripts/verify-build.mjs",
+    "verify": "npm run lint && npm run test && npm run package && npm run verify:build"
+  },
+  "keywords": [
+    "chrome-extension",
+    "impulse-spending",
+    "local-first",
+    "privacy",
+    "shopping"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "@types/node": "^20.14.10",
+    "fake-indexeddb": "^6.2.5",
+    "jsdom": "^24.1.1",
+    "typescript": "^5.5.3",
+    "vite": "^8.0.12",
+    "vitest": "^4.1.6"
+  }
+}

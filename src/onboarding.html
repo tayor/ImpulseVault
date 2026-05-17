@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ImpulseVault - Get Started</title><link rel="stylesheet" href="./styles.css"></head>
+  <body class="onboarding-body">
+    <aside class="onboarding-left">
+      <div class="brand"><img src="./icons/icon128.png" alt=""><span>ImpulseVault</span></div>
+      <p class="muted">Pause the purchase. Keep the choice.</p>
+      <div class="steps"><span class="step active"><b>1</b>Setup</span><span class="step"><b>2</b>How it works</span><span class="step"><b>3</b>You're all set</span></div>
+      <h1>Create a pause before you purchase</h1>
+      <p class="muted">ImpulseVault helps you take control of impulsive spending by adding a thoughtful cooling-off period.</p>
+      <section class="privacy-list card"><strong>Your privacy, always</strong><div>👤 <b>No account required</b><br><span class="muted">Get started instantly. No sign-ups.</span></div><div>🛡 <b>Stored locally on your device</b><br><span class="muted">Your data stays on your device and never leaves.</span></div><div>🙈 <b>No shopping telemetry</b><br><span class="muted">We do not collect or track what you browse or buy.</span></div></section>
+    </aside>
+    <main class="onboarding-main">
+      <section class="setup-panel card">
+        <div class="setup-title"><b>1</b><div><h2>Choose your default cooling-off period</h2><p class="muted">This is the waiting period for newly locked items.</p></div></div>
+        <div class="choice-grid" id="cooldownChoices"></div>
+      </section>
+      <section class="setup-panel card">
+        <div class="setup-title"><b>2</b><div><h2>Choose your friction level</h2><p class="muted">This controls how much ImpulseVault gets in your way.</p></div></div>
+        <div class="choice-grid three" id="frictionChoices"></div>
+      </section>
+      <section class="setup-panel card setup-row"><div><b>3 Notifications (optional)</b><br><span class="muted">Get helpful reminders when your cooling-off periods end.</span></div><label class="switch"><input id="notificationsToggle" type="checkbox"><span class="slider"></span></label></section>
+      <section class="start-panel card"><button class="button primary" id="startButton">Start using ImpulseVault →</button><button class="button" id="privacyButton">Review privacy details ↗</button><span class="muted">You can change these settings anytime.</span></section>
+    </main>
+    <script type="module" src="./onboarding.ts"></script>
+  </body>
+</html>

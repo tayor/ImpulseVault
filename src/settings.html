@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ImpulseVault - Settings</title><link rel="stylesheet" href="./styles.css"></head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand"><img src="./icons/icon128.png" alt=""><span>ImpulseVault</span></div>
+        <p class="tagline">Pause the purchase. Keep the choice.</p>
+        <nav class="nav" aria-label="Primary">
+          <a href="./dashboard.html">⌂ Vault</a>
+          <a class="active" href="./settings.html">⚙ Settings</a>
+          <a href="#privacy">🛡 Privacy</a>
+          <a href="#sites">◎ Supported Sites</a>
+        </nav>
+      </aside>
+      <main class="main">
+        <header class="page-head"><div><h1>Settings</h1><p class="muted">Control cooldowns, site coverage, privacy, and local data.</p></div><button class="button primary" id="saveButton">Save settings</button></header>
+        <div class="settings-grid">
+          <section class="settings-panel card">
+            <h2>Core settings</h2>
+            <label class="field">Default cooling-off period<select id="cooldown"><option value="60">1 hour</option><option value="720">12 hours</option><option value="1440">24 hours</option><option value="4320">3 days</option><option value="10080">7 days</option></select></label>
+            <label class="field">Friction level<select id="friction"><option value="gentle">Gentle</option><option value="standard">Standard</option><option value="strict">Strict</option></select></label>
+            <label class="field">Currency<select id="currency"><option value="USD">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option></select></label>
+            <label class="field">Locale<input id="locale" value="en-US"></label>
+            <label><input id="notifications" type="checkbox"> Enable unlock notifications</label><br>
+            <label><input id="detailedNotifications" type="checkbox"> Include item names in notifications</label>
+            <div class="card-actions"><button class="button" id="resetSettingsButton">Reset settings to defaults</button></div>
+          </section>
+          <section class="settings-panel card" id="privacy">
+            <h2>Privacy and data</h2>
+            <p class="muted">Vault data, settings, and savings stay in this browser profile unless you export them.</p>
+            <div class="card-actions"><button class="button" id="exportButton">Export JSON</button><button class="button" id="importButton">Import JSON</button><button class="button danger" id="deleteAllButton">Delete all data</button></div>
+            <input id="importFile" type="file" accept="application/json" hidden>
+            <pre id="dataStatus" class="muted"></pre>
+          </section>
+          <section class="settings-panel card" id="sites">
+            <h2>Supported sites</h2>
+            <p class="muted">ImpulseVault intercepts high-intent purchase actions on these launch domains.</p>
+            <div class="domain-list" id="domainList"></div>
+          </section>
+          <section class="settings-panel card">
+            <h2>Open-source trust</h2>
+            <p class="muted">No analytics, no affiliate links, no account, no remote shopping telemetry.</p>
+            <a class="button" href="https://github.com/tayor/ImpulseVault" target="_blank" rel="noreferrer">View source</a>
+            <a class="button" href="https://tayor.github.io/ImpulseVault/privacy.html" target="_blank" rel="noreferrer">Privacy policy</a>
+          </section>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="./settings.ts"></script>
+  </body>
+</html>

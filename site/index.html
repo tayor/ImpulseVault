@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ImpulseVault</title>
+    <meta name="description" content="A local-first Chrome extension that adds a private cooling-off Vault before online purchases.">
+    <link rel="icon" href="./icon128.png">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="./index.html" aria-label="ImpulseVault home">
+          <span class="brand-mark"><img src="./icon128.png" alt=""></span>
+          <span>ImpulseVault</span>
+        </a>
+        <nav aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="./privacy.html">Privacy</a>
+          <a class="github-link" href="https://github.com/tayor/ImpulseVault">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.2.8-.6v-2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17 5 18 5.3 18 5.3c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.4c0 .4.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+            GitHub
+          </a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 1.8 5.6L19 10l-5.2 2.4L12 18l-1.8-5.6L5 10l5.2-2.4L12 2Zm6.5 12 1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3Z"/></svg>
+              Local-first Chrome extension
+            </p>
+            <h1>Pause the purchase. Keep the choice.</h1>
+            <p class="lede">ImpulseVault adds a private cooling-off Vault before supported checkout flows, giving you space to continue, abandon, or wait longer.</p>
+            <div class="actions">
+              <a class="button primary" href="https://github.com/tayor/ImpulseVault">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 17-5-5 5-5 1.4 1.4L5.8 12l3.6 3.6L8 17Zm8 0-1.4-1.4 3.6-3.6-3.6-3.6L16 7l5 5-5 5Zm-4.8 2H9l3.8-14H15l-3.8 14Z"/></svg>
+                View source
+              </a>
+              <a class="button" href="./privacy.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l4 4v16H6V2Zm7 1.5V7h3.5L13 3.5ZM8 11h8v2H8v-2Zm0 4h8v2H8v-2Z"/></svg>
+                Read privacy policy
+              </a>
+            </div>
+            <div class="trust-row" aria-label="Privacy guarantees">
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm0 2.2 6 2.3V11c0 3.9-2.4 7.6-6 8.8A9.6 9.6 0 0 1 6 11V6.5l6-2.3Zm3.8 5-4.7 5-2.5-2.5L7.2 13l3.9 3.9 6.1-6.4-1.4-1.3Z"/></svg>No account</span>
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10V8A5 5 0 0 0 7 8v2H5v12h14V10h-2ZM9 8a3 3 0 0 1 6 0v2H9V8Zm8 12H7v-8h10v8Z"/></svg>No telemetry</span>
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 18.6A5.5 5.5 0 0 0 16.5 8 7 7 0 0 0 3 10.6 4.5 4.5 0 0 0 4.5 19H8v-2H4.5A2.5 2.5 0 0 1 4 12.1l.9-.2.1-.9a5 5 0 0 1 9.8-1l.3.9.9-.2A3.5 3.5 0 0 1 18.3 17l-.7.3 1.4 1.3Zm-8.6 1.8 8-16 1.8.9-8 16-1.8-.9Z"/></svg>No backend</span>
+            </div>
+          </div>
+
+          <div class="vault-preview" aria-label="Vault dashboard preview">
+            <div class="preview-glow"></div>
+            <div class="preview-head">
+              <div>
+                <span>Estimated savings</span>
+                <strong>$492</strong>
+              </div>
+              <span class="live-pill"><i></i>Live vault</span>
+            </div>
+            <div class="vault-item">
+              <img src="./icon128.png" alt="">
+              <div><b>Sony WH-1000XM5</b><span class="locked">Locked · 23h 59m left</span></div>
+              <em></em>
+            </div>
+            <div class="vault-item">
+              <img src="./icon128.png" alt="">
+              <div><b>The Everywhere Backpack</b><span class="locked">Locked · 1d 6h left</span></div>
+              <em></em>
+            </div>
+            <div class="vault-item">
+              <img src="./icon128.png" alt="">
+              <div><b>Tree Runners</b><span class="unlocked">Unlocked · Ready for review</span></div>
+              <em></em>
+            </div>
+            <div class="chart-card" aria-hidden="true">
+              <div class="chart-axis"><span>$600</span><span>$300</span><span>$0</span></div>
+              <svg viewBox="0 0 520 150" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#7c62ff" stop-opacity=".55"/>
+                    <stop offset="1" stop-color="#1558ff" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <path class="fill" d="M0 130 C50 100 105 116 155 100 S225 88 260 70 S330 45 390 36 S470 24 520 8 L520 150 L0 150Z"/>
+                <path class="line" d="M0 130 C50 100 105 116 155 100 S225 88 260 70 S330 45 390 36 S470 24 520 8"/>
+              </svg>
+              <strong>$492</strong>
+            </div>
+          </div>
+        </section>
+
+        <section id="features" class="section">
+          <p class="section-kicker">Built for the moment before checkout</p>
+          <h2>A careful pause in the fastest part of shopping.</h2>
+          <div class="feature-grid">
+            <article>
+              <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM6.2 6l1.1 8h9.9l2.2-8H6.2ZM4 2H1v2h2.2l2 12H18l3.2-12H5.8L5.4 2H4Z"/></svg></span>
+              <h3>Checkout interception</h3>
+              <p>Detects high-intent purchase actions on supported retailer domains and creates a local Vault entry.</p>
+            </article>
+            <article>
+              <span class="feature-icon purple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4V4Zm2 2v12h12V6H6Zm6 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm-6 1h2v2H6v-2Zm10 0h2v2h-2v-2Z"/></svg></span>
+              <h3>Visual Vault</h3>
+              <p>Review locked, unlocked, abandoned, and continued items with countdowns and estimated savings.</p>
+            </article>
+            <article>
+              <span class="feature-icon blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h8a3 3 0 0 0 5.8 0H20V5h-2.2a3 3 0 0 0-5.8 0H4v2Zm11-2a1 1 0 1 1 0 2 1 1 0 0 1 0-2ZM4 13h2.2a3 3 0 0 0 5.8 0h8v-2h-8a3 3 0 0 0-5.8 0H4v2Zm5-2a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm-5 8h10.2a3 3 0 0 0 5.8 0H20v-2h-.2a3 3 0 0 0-5.8 0H4v2Zm13-2a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"/></svg></span>
+              <h3>User control</h3>
+              <p>Choose cooldown length, friction level, domain coverage, notification preference, and data controls.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="privacy-panel">
+          <div>
+            <p class="section-kicker">Privacy by default</p>
+            <h2>No account. No telemetry. No remote shopping data.</h2>
+            <p>Vault data stays in your browser profile unless you explicitly export it. ImpulseVault has no backend, analytics, affiliate links, or tracking pixels.</p>
+            <a class="button primary" href="./privacy.html">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm0 2.2 6 2.3V11c0 3.9-2.4 7.6-6 8.8A9.6 9.6 0 0 1 6 11V6.5l6-2.3Z"/></svg>
+              See full policy
+            </a>
+          </div>
+          <div class="shield-orbit" aria-hidden="true">
+            <span></span><span></span><span></span>
+            <div class="shield"> </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
